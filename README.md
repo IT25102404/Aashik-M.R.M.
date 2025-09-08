@@ -25,19 +25,25 @@ Git & GitHub | VS Code | IntelliJ
 
 📊 GitHub Stats
 🔹 General Stats
-![Aashik's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![Aashik's GitHub stats](https://github-readme-stats.vercel.app/api?username=IT25102404
+&show_icons=true&theme=radical)
 
 🔹 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IT25102404
+&layout=compact&theme=radical)
 
 🔹 Contribution Activity
-[![Aashik's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=radical)](https://github.com/YOUR_USERNAME)
+[![Aashik's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=IT25102404
+&theme=radical)](https://github.com/IT25102404
+)
 
 🔹 Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=IT25102404
+&theme=radical)
 
 🔹 Achievements & Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=IT25102404
+&theme=radical&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 📫 Connect With Me
 
