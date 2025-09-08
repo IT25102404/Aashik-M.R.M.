@@ -38,8 +38,7 @@ Git & GitHub | VS Code | IntelliJ
 )
 
 🔹 Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=IT25102404
-&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=IT25102404&theme=radical)
 
 🔹 Achievements & Trophies
 [![trophy](https://github-profile-trophy.vercel.app/?username=IT25102404
